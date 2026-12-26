@@ -1,0 +1,33 @@
+CODEALPHA MACHINE LEARNING INTERNSHIP
+PROJECT 3: HEART DISEASE DATASET CLASSIFICATION
+
+Student: Yugesh Kothari
+Programme: B.Tech CSE – AI & ML
+
+1. ABSTRACT
+Write a short summary of the educational classification workflow after completing the notebook.
+
+2. OBJECTIVE
+To demonstrate data preparation, model training, cross-validation and evaluation on the UCI Heart Disease dataset.
+
+3. DATASET
+Source: UCI Machine Learning Repository, Heart Disease dataset.
+Describe the 13 input features and original target encoding. Explain the binary mapping (0 versus values 1–4).
+
+4. METHODOLOGY
+Dataset loading, missing-value inspection, train/test split, numerical imputation and scaling, categorical imputation and one-hot encoding.
+
+5. ALGORITHMS
+Logistic Regression, Random Forest and XGBoost.
+
+6. RESULTS
+Insert your actual cross-validation table, held-out test metrics, confusion matrix, ROC curve and feature-importance plot. Do not invent values.
+
+7. LIMITATIONS
+Small historical dataset; target simplification; limited representativeness; dataset performance does not establish clinical validity.
+
+8. CONCLUSION
+Summarize what you implemented and learned based on actual results.
+
+DISCLAIMER
+Educational project only. Not a medical diagnostic tool and not for healthcare decisions.
